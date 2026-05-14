@@ -41,8 +41,8 @@ public class AlunoBuilder {
     }
 
 
-    public void printarObj(){
-        System.out.println(this.aluno);
+    public Aluno build(){
+        return this.aluno;
     }
 
 

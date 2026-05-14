@@ -6,9 +6,9 @@ void main() {
             .nome("joao")
             .cpf("55412566558")
             .idade(23)
+            .build()
     ;
 
-    bb.printarObj();
 
 
 }
